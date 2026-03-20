@@ -1,0 +1,14 @@
+@use './quasar.variables.sass' as vars
+
+@use 'quasar/src/css/variables.sass' with (
+	$primary: vars.$primary,
+	$secondary: vars.$secondary,
+	$accent: vars.$accent,
+	$dark: vars.$dark,
+	$positive: vars.$positive,
+	$negative: vars.$negative,
+	$info: vars.$info,
+	$warning: vars.$warning
+)
+
+@use 'quasar/src/css/index.sass'
